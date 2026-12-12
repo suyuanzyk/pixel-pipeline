@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Demo / local outputs
+demo-out/
+*-pal.png
+*-logical.png
+palette.png
+
+# Secrets & local config — never commit
+.env
+*.key
+*.pem
+credentials*
+*secret*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
